@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+}
+
+
+header {
+
+    background-color: #585656;
+
+    color: rgb(250, 245, 245);
+
+    text-align: center;
+
+    padding: 20px;
+
+}
+
+main {
+
+    display: flex;
+
+}
+
+.pokedex {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+
+    padding: 20px;
+
+}
+
+
+
+.pokemon img {
+
+    width: 80px;
+
+}
+
+footer {
+
+    background-color: #585656;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+}
+
+.card {
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    color: white;
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+
+}
